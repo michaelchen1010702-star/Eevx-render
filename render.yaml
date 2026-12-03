@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: eevx-local-server
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 server.py
+    envVars:
+      - key: EEVX_PORT
+        value: "10000"
